@@ -1,0 +1,66 @@
+.section {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--bg-white);
+  border-bottom: 0.5px solid var(--border);
+}
+
+.card {
+  padding: 32px 36px;
+  border-right: 0.5px solid var(--border);
+  transition: background 0.2s ease;
+}
+
+.card:last-child {
+  border-right: none;
+}
+
+.card:hover {
+  background: #FDFCF9;
+}
+
+.value {
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.045em;
+  line-height: 1;
+  display: flex;
+  align-items: baseline;
+  gap: 2px;
+}
+
+.suffix {
+  font-size: 26px;
+  color: var(--accent-blue);
+}
+
+.label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.company {
+  display: inline-block;
+  font-size: 10px;
+  color: #C4C2BB;
+  margin-top: 6px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 900px) {
+  .section { grid-template-columns: repeat(2, 1fr); }
+  .card:nth-child(2) { border-right: none; }
+  .card:nth-child(1),
+  .card:nth-child(2) { border-bottom: 0.5px solid var(--border); }
+}
+
+@media (max-width: 480px) {
+  .section { grid-template-columns: 1fr 1fr; }
+  .card { padding: 24px 20px; }
+  .value { font-size: 32px; }
+}

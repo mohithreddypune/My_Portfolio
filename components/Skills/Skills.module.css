@@ -1,0 +1,135 @@
+.section {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  border-bottom: 0.5px solid var(--border);
+  min-height: 500px;
+}
+
+.sidebar {
+  background: var(--bg-dark);
+  padding: 56px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.sidebarTitle {
+  font-family: var(--font-display);
+  font-size: 34px;
+  font-weight: 800;
+  color: var(--text-white);
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.sidebarTitle span { color: var(--accent-blue-light); }
+
+.sidebarDesc {
+  font-size: 12px;
+  color: #5A5850;
+  line-height: 1.75;
+  margin-bottom: 32px;
+  flex: 1;
+}
+
+.sidebarStat {
+  border-top: 0.5px solid #1E1E1C;
+  padding-top: 20px;
+}
+
+.statVal {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 800;
+  color: var(--text-white);
+  letter-spacing: -0.04em;
+}
+
+.statLbl {
+  display: block;
+  font-size: 11px;
+  color: #4A4840;
+  margin-top: 4px;
+}
+
+.skillsContent {
+  background: var(--bg-primary);
+}
+
+.skillsHeader {
+  padding: 24px 40px 0;
+  border-bottom: 0.5px solid var(--border);
+  padding-bottom: 20px;
+  margin-bottom: 0;
+}
+
+.sectionLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.skillRow {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  align-items: start;
+  gap: 24px;
+  padding: 20px 40px;
+  border-bottom: 0.5px solid var(--border);
+}
+
+.skillRow:last-child {
+  border-bottom: none;
+}
+
+.rowLabel {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  font-weight: 500;
+  padding-top: 6px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.chip {
+  font-size: 12px;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: var(--bg-white);
+  border: 0.5px solid var(--border);
+  color: #2A2A24;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.chip:hover {
+  border-color: #B4B2AB;
+  transform: translateY(-1px);
+}
+
+.chipHighlight {
+  background: var(--accent-blue-bg);
+  border-color: #C4D4F5;
+  color: var(--accent-blue);
+}
+
+.chipHighlight:hover {
+  border-color: var(--accent-blue);
+}
+
+@media (max-width: 900px) {
+  .section { grid-template-columns: 1fr; }
+  .sidebar { padding: 40px 24px; }
+  .skillRow { grid-template-columns: 1fr; padding: 18px 24px; gap: 12px; }
+  .skillsHeader { padding: 20px 24px; }
+}
